@@ -2,7 +2,7 @@
 PWA estático, HTML/CSS/JS, IndexedDB. Sem dependências.
 
 ## Publicação
-Crie um repositório GitHub, copie os arquivos (inclusive .github), configure Settings > Pages > Build and deployment > Source: GitHub Actions. Faça push para main. A URL aparece em Actions e Pages. No Safari do iPhone: Compartilhar > Adicionar à Tela de Início.
+Configure Settings > Pages > Build and deployment > Source: Deploy from a branch, selecione `main` e `/(root)`, e faça push. O site fica em https://arthursmuller.github.io/mari-app/. No Safari do iPhone: Compartilhar > Adicionar à Tela de Início.
 
 ## Local
 `python3 -m http.server 8080` e abra http://localhost:8080. Não use file://.
